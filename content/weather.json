@@ -6,113 +6,113 @@
   },
   "source": "National Weather Service",
   "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.7128&lon=-74.006",
-  "updatedAt": "2026-12-28T02:16:11.716Z",
+  "updatedAt": "2026-12-28T21:21:51.989Z",
   "current": {
-    "temperature": 45,
+    "temperature": 47,
     "temperatureUnit": "F",
-    "shortForecast": "Light Rain",
-    "windSpeed": "NE wind 8 to 29 mph",
-    "detail": "Rain after 10pm. Cloudy. Low around 45, with temperatures rising to around 47 overnight. Northeast wind 8 to 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "shortForecast": "Rain",
+    "windSpeed": "N wind 29 to 33 mph",
+    "detail": "Rain. Cloudy, with a high near 47. North wind 29 to 33 mph, with gusts as high as 49 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
   },
   "periods": [
     {
-      "name": "Tonight",
-      "temperature": 45,
+      "name": "This Afternoon",
+      "temperature": 47,
       "temperatureUnit": "F",
-      "windSpeed": "8 to 29 mph",
-      "windDirection": "NE",
-      "shortForecast": "Light Rain",
-      "detailedForecast": "Rain after 10pm. Cloudy. Low around 45, with temperatures rising to around 47 overnight. Northeast wind 8 to 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-      "isDaytime": false
-    },
-    {
-      "name": "Monday",
-      "temperature": 50,
-      "temperatureUnit": "F",
-      "windSpeed": "32 mph",
+      "windSpeed": "29 to 33 mph",
       "windDirection": "N",
       "shortForecast": "Rain",
-      "detailedForecast": "Rain. Cloudy. High near 50, with temperatures falling to around 48 in the afternoon. North wind around 32 mph, with gusts as high as 58 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+      "detailedForecast": "Rain. Cloudy, with a high near 47. North wind 29 to 33 mph, with gusts as high as 49 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
       "isDaytime": true
     },
     {
-      "name": "Monday Night",
+      "name": "Tonight",
       "temperature": 44,
       "temperatureUnit": "F",
-      "windSpeed": "21 to 32 mph",
+      "windSpeed": "17 to 28 mph",
       "windDirection": "NW",
-      "shortForecast": "Rain",
-      "detailedForecast": "Rain. Cloudy. Low around 44, with temperatures rising to around 46 overnight. Northwest wind 21 to 32 mph, with gusts as high as 44 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+      "shortForecast": "Light Rain",
+      "detailedForecast": "Rain. Mostly cloudy, with a low around 44. Northwest wind 17 to 28 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible.",
       "isDaytime": false
     },
     {
       "name": "Tuesday",
-      "temperature": 49,
+      "temperature": 48,
       "temperatureUnit": "F",
-      "windSpeed": "12 to 20 mph",
+      "windSpeed": "12 to 17 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Light Rain then Mostly Sunny",
-      "detailedForecast": "A chance of rain before 7am. Mostly sunny. High near 49, with temperatures falling to around 47 in the afternoon. West wind 12 to 20 mph. Chance of precipitation is 40%.",
+      "shortForecast": "Mostly Sunny",
+      "detailedForecast": "Mostly sunny, with a high near 48. West wind 12 to 17 mph.",
       "isDaytime": true
     },
     {
       "name": "Tuesday Night",
-      "temperature": 40,
+      "temperature": 39,
       "temperatureUnit": "F",
-      "windSpeed": "10 to 14 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
-      "detailedForecast": "A slight chance of rain after 1am. Mostly cloudy. Low around 40, with temperatures rising to around 42 overnight. West wind 10 to 14 mph. Chance of precipitation is 20%.",
+      "windSpeed": "7 to 12 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Cloudy then Chance Rain And Snow",
+      "detailedForecast": "A chance of rain between 1am and 4am, then a chance of rain and snow. Mostly cloudy, with a low around 39. Northwest wind 7 to 12 mph. Chance of precipitation is 50%.",
       "isDaytime": false
     },
     {
       "name": "Wednesday",
-      "temperature": 47,
+      "temperature": 42,
       "temperatureUnit": "F",
-      "windSpeed": "17 mph",
-      "windDirection": "W",
-      "shortForecast": "Slight Chance Light Rain then Mostly Sunny",
-      "detailedForecast": "A slight chance of rain before 7am. Mostly sunny, with a high near 47.",
+      "windSpeed": "13 to 16 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Sunny",
+      "detailedForecast": "Mostly sunny, with a high near 42. Northwest wind 13 to 16 mph. New rainfall amounts less than a tenth of an inch possible.",
       "isDaytime": true
     },
     {
       "name": "Wednesday Night",
-      "temperature": 36,
+      "temperature": 34,
       "temperatureUnit": "F",
       "windSpeed": "10 to 15 mph",
-      "windDirection": "W",
+      "windDirection": "NW",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 36.",
+      "detailedForecast": "Mostly clear, with a low around 34.",
       "isDaytime": false
+    },
+    {
+      "name": "Thursday",
+      "temperature": 45,
+      "temperatureUnit": "F",
+      "windSpeed": "9 mph",
+      "windDirection": "NW",
+      "shortForecast": "Sunny",
+      "detailedForecast": "Sunny, with a high near 45.",
+      "isDaytime": true
     }
   ],
   "alerts": [
     {
-      "event": "Coastal Flood Advisory",
+      "event": "Flood Advisory",
       "severity": "Minor",
       "urgency": "Expected",
-      "headline": "Coastal Flood Advisory issued December 27 at 2:19PM EST until December 28 at 2:00PM EST by NWS Upton NY",
-      "description": "* WHAT...1 to 1 1/2 ft of inundation above ground level expected in vulnerable areas near the waterfront and shoreline. * WHERE...New York (Manhattan) and Kings (Brooklyn) Counties. * WHEN...From 10 AM to 2 PM EST Monday. * COASTAL FLOOD IMPACTS...Widespread minor flooding is expected in the most vulnerable locations near the waterfront and shoreline. Some roads and low lying property including parking lots, parks, lawns and homes/businesses with basements near the waterfront will experience shallow flooding. *…",
-      "onset": "2026-12-28T10:00:00-05:00",
-      "expires": "2026-12-28T14:00:00-05:00"
+      "headline": "Flood Advisory issued December 28 at 4:21PM EST until December 28 at 5:30PM EST by NWS Upton NY",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...Bergen County in northeastern New Jersey... Essex County in northeastern New Jersey... Hudson County in northeastern New Jersey... Eastern Passaic County in northeastern New Jersey... Union County in northeastern New Jersey... Bronx County in southeastern New York... Kings (Brooklyn) County in southeastern New York... New York (Manhattan) County in southeastern New York... Queens County in southeastern New York... Richmond (Staten Island) County…",
+      "onset": "2026-12-28T16:21:00-05:00",
+      "expires": "2026-12-28T17:30:00-05:00"
     },
     {
       "event": "Flood Watch",
       "severity": "Severe",
       "urgency": "Future",
-      "headline": "Flood Watch issued December 27 at 1:29PM EST until December 29 at 7:00AM EST by NWS Upton NY",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...Portions of southern Connecticut, including the following areas, Northern Fairfield, Northern Middlesex, Northern New Haven, Northern New London, Southern Fairfield, Southern Middlesex, Southern New Haven and Southern New London, northeast New Jersey, including the following areas, Eastern Bergen, Eastern Essex, Eastern Passaic, Eastern Union, Hudson, Western Bergen, Western Essex, Western Passaic and Western Union, and southeast…",
-      "onset": "2026-12-28T01:00:00-05:00",
-      "expires": "2026-12-28T04:00:00-05:00"
+      "headline": "Flood Watch issued December 28 at 2:40PM EST until December 29 at 7:00AM EST by NWS Upton NY",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues to be possible. * WHERE...All of southern Connecticut, northeast New Jersey, and southeast New York. * WHEN...Through Tuesday morning. * IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low lying and flood prone locations. Creeks and streams may rise out of their banks. Flooding may occur in poor drainage and urban areas. Area creeks and streams are running high and could flood with more heavy rain. * ADDITIONAL…",
+      "onset": "2026-12-28T14:40:00-05:00",
+      "expires": "2026-12-28T22:45:00-05:00"
     },
     {
       "event": "High Wind Warning",
       "severity": "Severe",
       "urgency": "Expected",
-      "headline": "High Wind Warning issued December 27 at 1:25PM EST until December 28 at 7:00PM EST by NWS Upton NY",
-      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 60 mph expected. * WHERE...Portions of southern Connecticut, northeast New Jersey, and southeast New York. * WHEN...From 4 AM to 7 PM EST Monday. * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile vehicles.",
-      "onset": "2026-12-28T04:00:00-05:00",
-      "expires": "2026-12-28T04:00:00-05:00"
+      "headline": "High Wind Warning issued December 28 at 2:28PM EST until December 28 at 7:00PM EST by NWS Upton NY",
+      "description": "* WHAT...Northeast winds 20 to 30 mph with gusts 50 to 60 mph. * WHERE...Long Island, New York City and adjacent portions of northeast New Jersey, southern Westchester and coastal Connecticut. Portions of southern Connecticut, northeast New Jersey, and southeast New York. * WHEN...Until 7 PM EST this evening. * IMPACTS...Damaging winds will blow down trees and power lines. Widespread power outages are expected. Travel will be difficult, especially for high profile vehicles. * ADDITIONAL DETAILS...Winds were at…",
+      "onset": "2026-12-28T14:28:00-05:00",
+      "expires": "2026-12-28T19:00:00-05:00"
     }
   ]
 }
