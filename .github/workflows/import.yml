@@ -30,8 +30,8 @@ jobs:
           rm -rf /tmp/meridian-import
           mkdir -p /tmp/meridian-import
           unzip -q /tmp/meridian.zip -d /tmp/meridian-import
+          rm -rf /tmp/meridian-import/.github
           cp -R /tmp/meridian-import/. .
-          rm -f .github/workflows/import.yml
           ls -la
 
       - name: Commit imported files
