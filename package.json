@@ -1,0 +1,19 @@
+{
+  "name": "new-york-meridian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The New York Meridian — an independent, AI-assisted daily newspaper built as a static site for GitHub Pages.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build.mjs",
+    "daily": "node scripts/daily-agent.mjs",
+    "daily:dry": "node scripts/daily-agent.mjs --dry-run",
+    "serve": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

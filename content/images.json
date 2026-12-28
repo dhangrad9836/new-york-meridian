@@ -1,0 +1,154 @@
+{
+  "kyiv": {
+    "src": "assets/images/kyiv.jpg",
+    "alt": "A panoramic view of central Kyiv, Ukraine.",
+    "caption": "Kyiv, the Ukrainian capital, where Russian strikes killed at least 12 people on Sunday. File photo.",
+    "credit": "Ralf Roletschek / Wikimedia Commons",
+    "license": "GFDL 1.2",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3A17-07-02-Maidan_Nezalezhnosti_RR74377-PANORAMA.jpg"
+  },
+  "noreaster": {
+    "src": "assets/images/noreaster.jpg",
+    "alt": "A satellite image of a large nor’easter off the U.S. East Coast.",
+    "caption": "A satellite image of a January 2018 nor’easter off the U.S. East Coast. Forecasters warned of a similar storm on Monday. File photo.",
+    "credit": "NOAA / Wikimedia Commons",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEarly_January_2018_Nor'easter_2018-01-04_1345Z.jpg"
+  },
+  "capitol": {
+    "src": "assets/images/capitol.jpg",
+    "alt": "The east front of the United States Capitol.",
+    "caption": "The United States Capitol. The Export Controls Modernization Act passed the House 331–0 and the Senate by unanimous consent.",
+    "credit": "Martin Falbisoner / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AUS_Capitol_east_side.JPG"
+  },
+  "havana": {
+    "src": "assets/images/havana.jpg",
+    "alt": "The Malecón seawall in Havana, Cuba.",
+    "caption": "The Malecón in Havana. Washington has tightened sanctions and oil restrictions on Cuba. File photo.",
+    "credit": "Ezarate / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAvMalecon-LaHabanaCuba-04735.jpg"
+  },
+  "belgrade": {
+    "src": "assets/images/belgrade.jpg",
+    "alt": "A panorama of Belgrade, Serbia.",
+    "caption": "Belgrade, the Serbian capital, where Radomir Saičić won the presidency on Sunday, preliminary results showed. File photo.",
+    "credit": "ZlatanJovanovic / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3APanorama_Belgrad.jpg"
+  },
+  "telaviv-protest": {
+    "src": "assets/images/telaviv-protest.jpg",
+    "alt": "A crowd of protesters demonstrating with Israeli flags.",
+    "caption": "A protest in Israel in 2023. File photo: Saturday’s demonstration was the third consecutive weekly protest against Prime Minister Gadi Eisenkot’s government.",
+    "credit": "Oren Rozen / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ADemonstrating_against_judicial_reform_260323_03.jpg"
+  },
+  "nyc": {
+    "src": "assets/images/nyc.jpg",
+    "alt": "The Empire State Building rises above the Manhattan skyline.",
+    "caption": "Manhattan. Forecasters warned of flooding rain and wind gusts up to 58 m.p.h. on Monday. File photo.",
+    "credit": "Dllu / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AView_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg"
+  },
+  "times-square": {
+    "src": "assets/images/times-square.jpg",
+    "alt": "Times Square at night, filled with billboards and crowds.",
+    "caption": "Times Square. A new crystal ball will drop at midnight on Dec. 31 to mark the start of 2027. File photo.",
+    "credit": "Terabass / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANew_york_times_square-terabass.jpg"
+  },
+  "soho-church": {
+    "src": "assets/images/soho-church.jpg",
+    "alt": "The brick and stone facade of St. Anthony of Padua Church in SoHo.",
+    "caption": "The Church of St. Anthony of Padua on West Houston Street in SoHo.",
+    "credit": "Ajay Suresh / Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASt._Anthony_of_Padua_Church_-_Manhattan_(55380817691).jpg"
+  },
+  "tokyo": {
+    "src": "assets/images/tokyo.jpg",
+    "alt": "Office towers in Marunouchi, Tokyo, in autumn.",
+    "caption": "The Marunouchi district of Tokyo. Japan’s factory output rose just 0.2 percent in November. File photo.",
+    "credit": "Kakidai / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATokyo_Marunouchi_in_autumn.jpg"
+  },
+  "hydrothermal": {
+    "src": "assets/images/hydrothermal.jpg",
+    "alt": "A black smoker hydrothermal vent on the ocean floor.",
+    "caption": "A black smoker vents mineral-rich water on the seafloor. Endurance Energy tested a geothermal plant near a vent off Oregon. File photo: NOAA.",
+    "credit": "P. Rona, NOAA / Wikimedia Commons",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABlacksmoker_in_Atlantic_Ocean.jpg"
+  },
+  "coral": {
+    "src": "assets/images/coral.jpg",
+    "alt": "A vivid coral reef with a blue starfish.",
+    "caption": "A coral reef. Hawai‘i’s coral reef insurance policy paid out after two hurricanes this year. File photo.",
+    "credit": "Richard Ling / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABlue_Linckia_Starfish.JPG"
+  },
+  "sydney": {
+    "src": "assets/images/sydney.jpg",
+    "alt": "The Sydney Opera House beside the harbour.",
+    "caption": "The Sydney Opera House. Sydney recorded its coldest Christmas in 14 years. File photo.",
+    "credit": "Matthew Field / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASydney_opera_house_side_view.jpg"
+  },
+  "metlife": {
+    "src": "assets/images/metlife.jpg",
+    "alt": "An aerial view of MetLife Stadium in East Rutherford, New Jersey.",
+    "caption": "MetLife Stadium, where the Jets beat the Patriots 34–0 on Sunday.",
+    "credit": "Anthony Quintano / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMetlife_stadium_(Aerial_view).jpg"
+  },
+  "opera-kyiv": {
+    "src": "assets/images/opera-kyiv.jpg",
+    "alt": "The columned facade of the National Opera of Ukraine in Kyiv.",
+    "caption": "The National Opera of Ukraine in Kyiv. Its new ballet, “Shchedryk: One Song. Millions of Lives,” premiered on Christmas Eve after a deadly Russian drone strike nearby. File photo.",
+    "credit": "Posterrr / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3A%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%B0_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0_DSC_5329_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB.%2C_50.jpg"
+  },
+  "brooklyn-museum": {
+    "src": "assets/images/brooklyn-museum.jpg",
+    "alt": "The entrance of the Brooklyn Museum on Eastern Parkway.",
+    "caption": "The Brooklyn Museum. More than 300 works entered its collection between December 2025 and October 2026.",
+    "credit": "Ajay Suresh / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_Entrance_(52302265063).jpg"
+  },
+  "la-river": {
+    "src": "assets/images/la-river.jpg",
+    "alt": "The Los Angeles River running high after several days of rain.",
+    "caption": "The Los Angeles River in Reseda after a storm in November 2025. Forecasters expected two atmospheric rivers this week. File photo.",
+    "credit": "Alexis Doine / Wikimedia Commons",
+    "license": "CC0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AThe_Los_Angeles_River_in_Reseda_after_several_days_of_rain_(November_2025).jpg"
+  },
+  "airport": {
+    "src": "assets/images/airport.jpg",
+    "alt": "An airport terminal concourse with travelers and aircraft.",
+    "caption": "Airports in the New York region entered one of their busiest stretches of the year as a nor’easter approached. File photo.",
+    "credit": "formulanone / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAtlanta_Airport_Aerial_Angle_(31435634003)_(2).jpg"
+  },
+  "pfchangs": {
+    "src": "assets/images/pfchangs.jpg",
+    "alt": "The exterior of a P.F. Chang’s restaurant.",
+    "caption": "P.F. Chang’s opened its U.S. restaurants on Christmas Day for the first time in its 33-year history. File photo.",
+    "credit": "Ajay Suresh / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AP._F._Chang's_(51787277577).jpg"
+  }
+}

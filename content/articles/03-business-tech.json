@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "japan-factory-output-boj-weak-yen",
+    "section": "business",
+    "headline": "Japan’s Factory Output Stumbles as a Weak Yen Tests the Central Bank",
+    "dek": "Industrial production rose just 0.2 percent in November, far short of forecasts, while Bank of Japan policymakers warned that a sliding currency could keep inflation aloft.",
+    "summary": "Japan’s factory output missed forecasts in November and retail sales slowed, while minutes from the Bank of Japan’s December meeting showed growing concern about the inflationary effects of a weak yen.",
+    "byline": "By The Meridian Newsroom",
+    "publishedAt": "2026-12-28T06:10:00-05:00",
+    "homeRank": 72,
+    "imageKey": "tokyo",
+    "body": [
+      "TOKYO — Japan’s factories managed only a modest increase in output in November, government data showed on Monday, underscoring the fragility of the country’s recovery as a weak yen complicates the central bank’s fight against inflation.",
+      "Industrial production rose 0.2 percent from October, according to the Ministry of Economy, Trade and Industry, well below the median market forecast of a 1.2 percent gain. Output had fallen 1.4 percent in October, and the latest reading was up 4.8 percent from a year earlier, short of expectations for a 5.6 percent increase. Manufacturers surveyed by the ministry expected output to rise 2.4 percent in December and 13.6 percent in January.",
+      "Consumers offered little support. Retail sales increased 2.2 percent from a year earlier, slowing from a revised 3.7 percent gain in October and missing forecasts for 2.7 percent growth. The soft data came as the Bank of Japan digested its decision on Dec. 18 to raise interest rates to a 31-year high and signal that further increases may follow.",
+      "A summary of opinions from that two-day meeting, released on Monday, showed policymakers focused on the yen, whose weakness raises the cost of imported fuel and raw materials even as it helps exporters. “With regards to the yen’s recent depreciation, there’s concern it could lead to a further upward deviation in prices as the impact of currency moves on prices is increasing,” one board member was quoted as saying. “As such, holding off on a rate hike at this meeting entails considerable risk.”",
+      "Another member said the yen had been “under downward pressure from rate hikes in the US and Europe,” and argued that while monetary policy does not directly target exchange rates, currency moves are among the most important factors affecting domestic prices. The remarks suggest the central bank sees a weaker yen less as a benign byproduct of easy money than as a channel through which inflation could become more persistent.",
+      "For now, the export sector is carrying much of the load. Output was supported by gains in airplane parts and chip-making machinery, sectors tied to global aviation and the artificial intelligence build-out. But economists cautioned that demand for both could cool quickly if the A.I. investment cycle slows or if political tensions in the Middle East disrupt trade and energy prices. The yen’s path, and the Bank of Japan’s willingness to keep tightening, will shape whether higher import costs seep further into household budgets in 2027."
+    ],
+    "keyFacts": [
+      "Japan’s industrial production rose 0.2 percent in November from October; economists had expected a 1.2 percent gain.",
+      "The Bank of Japan raised rates to a 31-year high on Dec. 18 and discussed the inflationary risk of a weak yen, according to a summary of opinions released Monday.",
+      "Retail sales rose 2.2 percent from a year earlier, missing forecasts for 2.7 percent growth."
+    ],
+    "sources": [
+      { "title": "Japan November factory output edges up 0.2% month-on-month", "publisher": "Reuters, via Investing.com", "url": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220", "date": "2026-12-28" },
+      { "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows", "publisher": "Reuters, via Investing.com", "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222", "date": "2026-12-28" },
+      { "title": "Japan factory output, retail sales miss forecasts in Nov", "publisher": "Investing.com", "url": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223", "date": "2026-12-28" }
+    ],
+    "tags": ["Japan", "Bank of Japan", "Yen", "Economy"]
+  },
+  {
+    "slug": "sk-hynix-hbm4e-mass-production",
+    "section": "technology",
+    "headline": "SK hynix Begins Mass Production of HBM4E, Its Newest A.I. Memory Chip",
+    "dek": "The South Korean company said its 8-High 32GB chips deliver speeds above 16Gbps per pin and use more than 20 percent less power than the previous generation.",
+    "summary": "SK hynix said it had completed development of HBM4E and started mass production ahead of schedule, aiming to lock in a lead in the high-bandwidth memory that powers A.I. accelerators.",
+    "byline": "By The Meridian Newsroom",
+    "publishedAt": "2026-12-28T06:05:00-05:00",
+    "homeRank": 68,
+    "body": [
+      "SEOUL — SK hynix, the South Korean memory maker, said on Sunday that it had completed development of its next-generation HBM4E chip and begun mass production, pressing its advantage in the high-bandwidth memory market that has become a bottleneck in the global artificial intelligence boom.",
+      "The first product in mass production is the 8-High HBM4E, which stacks eight 32-gigabit DRAM dies to reach 32 gigabytes per cube. SK hynix said the chip delivers data speeds above 16Gbps per pin and improves power efficiency by more than 20 percent compared with the previous HBM4 generation.",
+      "The company said customer demand was shifting toward the 8-High configuration, prompting it to pull mass production forward. It began sampling a 12-High, 48GB version in June for customers planning higher-capacity systems, while developing the 8-High product in parallel.",
+      "“By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level optimization tailored to their needs,” said Justin Kim, president and head of SK hynix’s A.I. infrastructure business. Cha Seon-Yong, the company’s head of development, said HBM4E resulted from optimizing every core technology “from DRAM and base die design to packaging.”",
+      "The chip combines 32Gb DRAM dies made on the company’s sixth-generation 10-nanometer-class process, a 12-nanometer base die and Advanced MR-MUF packaging, a process that fills gaps between stacked chips with a protective material. SK hynix said it would expand HBM4E volume in line with customer schedules and work on custom HBM products tailored to particular A.I. workloads.",
+      "High-bandwidth memory has become one of the most closely watched corners of the semiconductor industry because A.I. accelerators require enormous amounts of fast memory to keep their processors fed. Rivals are racing to qualify their own next-generation parts, and SK hynix’s early start is an effort to secure design wins at major technology companies. The announcement was made by the company; its claims about performance and power efficiency have not been independently verified."
+    ],
+    "keyFacts": [
+      "SK hynix began mass production of 8-High 32GB HBM4E, which stacks eight 32Gb DRAM dies.",
+      "The company said the chip offers speeds above 16Gbps per pin and more than 20 percent better power efficiency than HBM4.",
+      "It combines 1c DRAM, a 12nm base die and Advanced MR-MUF packaging; SK hynix also plans custom HBM products."
+    ],
+    "sources": [
+      { "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’", "publisher": "SK hynix Newsroom", "url": "https://news.skhynix.com/en/mass-production-hbm4e", "date": "2026-12-27" }
+    ],
+    "tags": ["SK hynix", "Chips", "Artificial Intelligence", "South Korea"]
+  },
+  {
+    "slug": "china-industrial-profits-ai-electronics-boom",
+    "section": "business",
+    "headline": "China’s Factory Profits Slow Sharply as the A.I. Electronics Boom Masks Weakness Elsewhere",
+    "dek": "Industrial profit growth fell to 4.9 percent in November from 20.1 percent in October. Electronics makers more than doubled their profits, while carmakers’ earnings slumped.",
+    "summary": "China’s industrial profit growth slowed to 4.9 percent in November, official data showed, as a surge in electronics earnings linked to A.I. demand masked a broad squeeze in the rest of the factory sector.",
+    "byline": "By The Meridian Newsroom",
+    "publishedAt": "2026-12-28T06:00:00-05:00",
+    "homeRank": 66,
+    "body": [
+      "BEIJING — Profit growth at China’s large industrial companies slowed sharply in November, official data showed, as a boom in electronics tied to the global artificial intelligence build-out obscured weakness across much of the rest of the factory sector.",
+      "Industrial profits rose 4.9 percent from a year earlier in November, down from 20.1 percent in October, the National Bureau of Statistics said on Sunday. It was the weakest monthly reading since August, when profits grew 4.2 percent. For the first 11 months of the year, profits rose 14.8 percent to 7.45 trillion yuan, or about $1.12 trillion, slowing from 16 percent growth through October.",
+      "The headline figures depend heavily on one industry. Profits at computer, telecommunications and electronics manufacturers rose 103.1 percent to 1.28 trillion yuan, or about $191 billion. According to an analysis of the bureau’s data by IntelliNews, that single category supplied roughly two-thirds of the 961 billion yuan increase in industrial profits for the year. Yu Weining, a senior statistician at the bureau, attributed the gains to rapid advances in A.I., which have lifted demand for computing chips, smart terminals and automated manufacturing equipment.",
+      "Outside electronics, three commodity-linked industries provided most of the remaining growth. Profits for nonferrous metal smelters rose 62.4 percent, coal miners’ profits increased 61 percent and chemical makers’ profits climbed 47.2 percent, according to IntelliNews. Excluding those four sectors, profits across the other 37 industries tracked by the bureau fell about 4.6 percent to 4.69 trillion yuan.",
+      "Carmakers were among the hardest hit. Their profits fell 28.5 percent to 314.2 billion yuan in January through November, even as revenue edged up 1.1 percent to 10.13 trillion yuan. Costs rose faster than sales, squeezing the industry’s profit margin to about 3.1 percent from 4.4 percent a year earlier. A prolonged price war at home has pushed manufacturers to chase volume abroad, adding sales but little in the way of margins.",
+      "The data also pointed to a stockpile problem. Finished-goods inventories were 13 percent higher at the end of November than a year earlier, roughly double the 6.6 percent growth in revenue, suggesting that factories are producing more than customers are absorbing. For Beijing, the challenge is that the brightest part of the industrial economy is also the most exposed to a global A.I. investment cycle that could cool, while the sectors that employ the most workers remain under pressure."
+    ],
+    "keyFacts": [
+      "Industrial profits grew 4.9 percent in November from a year earlier, down from 20.1 percent in October.",
+      "Electronics makers’ profits rose 103.1 percent, supplying about two-thirds of the year’s overall increase, according to IntelliNews’s analysis.",
+      "Carmakers’ profits fell 28.5 percent in January–November as a price war compressed margins."
+    ],
+    "sources": [
+      { "title": "China’s factory profit growth slumps to 4.9% as electronics carries the year", "publisher": "IntelliNews, via Yahoo Finance", "url": "https://finance.yahoo.com/economy/articles/chinas-factory-profit-growth-slumps-003623761.html", "date": "2026-12-28" },
+      { "title": "Industrial profits, January–November 2026", "publisher": "National Bureau of Statistics of China", "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html", "date": "2026-12-27" }
+    ],
+    "tags": ["China", "Economy", "Manufacturing", "Artificial Intelligence"]
+  },
+  {
+    "slug": "anthropic-glasswing-ai-security-flaws",
+    "section": "technology",
+    "headline": "Anthropic’s Project Glasswing Used A.I. to Find 134,500 Software Flaws",
+    "dek": "The effort gave partners including Google, Apple, Microsoft and JPMorganChase access to a restricted model to hunt for vulnerabilities. Critics ask whether finding bugs is the same as fixing them.",
+    "summary": "Anthropic’s Project Glasswing, launched in April, reported at least 134,500 vulnerabilities by October, about a quarter of them high or critical. It is now part of a broader cybersecurity program.",
+    "byline": "By The Meridian Newsroom",
+    "publishedAt": "2026-12-28T05:50:00-05:00",
+    "homeRank": 60,
+    "body": [
+      "As artificial intelligence made it easier for attackers to hunt for software weaknesses in 2026, Anthropic tried to turn the same capability to defense. Its Project Glasswing, launched in April with dozens of partners, gave trusted organizations access to a restricted A.I. model so they could scour their own systems for flaws and test their defenses before criminals or hostile states found the gaps.",
+      "By October, Anthropic reported that it and its partners had uncovered at least 134,500 vulnerabilities, roughly a quarter of which were rated high or critical in severity. Partners included Google, Apple, Microsoft and JPMorganChase, according to Scientific American, which named Glasswing one of the best inventions of the year.",
+      "The project relied on Claude Mythos, a model Anthropic did not release to the public. Developers could ask it to inspect code, suggest fixes and simulate attacks on their own systems, a practice known as red teaming. The goal was to buy defenders time before A.I.-assisted hacking became routine. “We learned in Glasswing that we can actually just use tokens” — the chunks of text that models process and generate — “to find a very large amount of the world’s vulnerabilities,” said Logan Graham, who led the project.",
+      "Graham said cybersecurity had not been “the front and center issue for AI labs” until recently, but is now “one of the most important conversations in AI.” Glasswing was folded into Anthropic’s broader cybersecurity program in October, and the company has begun giving more security professionals access to its most capable models under restrictions. Mythos remains off-limits to the general public.",
+      "The results have also drawn skepticism. Finding a flaw is not the same as fixing it, and critics, including researchers at the security firm VulnCheck, have warned that a flood of machine-generated bug reports could overwhelm developers, particularly at small organizations with few engineers. A model that can discover thousands of weaknesses in days may simply shift the bottleneck from detection to repair.",
+      "Anthropic is not alone. OpenAI announced a similar effort called Daybreak in May and expanded its work on open-source security in June. Together, the programs amount to an experiment in how A.I. companies will decide who gets access to the most powerful security tools, and under what safeguards. The number of flaws found is already clear; whether the internet is meaningfully safer may take far longer to measure."
+    ],
+    "keyFacts": [
+      "Project Glasswing reported at least 134,500 vulnerabilities by October, about a quarter rated high or critical.",
+      "Anthropic gave partners including Google, Apple, Microsoft and JPMorganChase access to Claude Mythos, which remains unavailable to the public.",
+      "Critics warn that a surge in bug discoveries could overwhelm developers’ ability to fix them."
+    ],
+    "sources": [
+      { "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws", "publisher": "Scientific American", "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws", "date": "2026-12-27" },
+      { "title": "Cyber Verification Program", "publisher": "Anthropic", "url": "https://www.anthropic.com/news/cyber-verification-program", "date": "2026" }
+    ],
+    "tags": ["Anthropic", "Cybersecurity", "Artificial Intelligence", "Software"]
+  },
+  {
+    "slug": "gas-prices-fall-lng-shipping-attacks",
+    "section": "business",
+    "headline": "Gas Prices Slide as Attacks on Tankers Raise a Different Kind of Risk",
+    "dek": "Mild weather and record U.S. exports pushed European gas down 11 percent this week. Yet strikes on LNG carriers in and around the Gulf are thinning the fleet willing to load there.",
+    "summary": "Natural gas prices fell across the three big markets in the Christmas week, with Europe’s benchmark down 11 percent, even as attacks on LNG carriers multiplied and European storage fell to its lowest level for the date in over a decade.",
+    "byline": "By The Meridian Newsroom",
+    "publishedAt": "2026-12-28T05:40:00-05:00",
+    "homeRank": 54,
+    "body": [
+      "More mild weather and a flood of American supply pushed natural gas prices lower in Europe, Asia and the United States over the Christmas week. The drop was a relief for buyers, but it sat uneasily beside a worsening security picture in the waters where much of the world’s liquefied natural gas is loaded.",
+      "Europe’s benchmark TTF fell 11 percent to 63.84 euros per megawatt-hour on Christmas Eve, its sixth consecutive weekly decline and the longest losing streak since June 2023. The U.S. Henry Hub contract slipped 3.6 percent to $3.44 per million British thermal units, its lowest this month, while Asian JKM ended at $20.74, about a quarter below its level a month earlier. Even after the slide, gas in Europe and Asia cost more than twice what it did a year earlier, according to the Brussels-based research group RCSGS.",
+      "Supply was the main reason. American output averaged a record of almost 116 billion cubic feet a day, and government data showed utilities withdrew 101 billion cubic feet from storage in the week to Dec. 18, leaving stocks 6.6 percent above their five-year average. European storage sites were 55.2 percent full on Dec. 22, about 12 percentage points below a year earlier and the lowest for the time of year in more than a decade; Germany’s facilities were 44.6 percent full. December LNG imports into Europe were on track to reach a record of about 13 million tonnes, roughly 30 percent more than a year earlier, most of it American.",
+      "The risk is concentrated at sea. On Tuesday, two LNG carriers were hit: the Al Shamal, part-owned by Qatar’s Nakilat, inside the Gulf, and the GasLog Greece near Fujairah on the eastern coast of the United Arab Emirates. Qatar’s Foreign Ministry blamed Iran for the attack on the Al Shamal, the third Nakilat vessel struck this month. Bloomberg counted at least five LNG carriers hit in December, and the maritime analyst Martin Kelly counted 13 strikes on ships at anchor in the Gulf’s export hubs, six of them at Fujairah. RCSGS reported that crossings of the Strait of Hormuz fell 41 percent, to 126 from 215, according to Kpler and MarineTraffic.",
+      "The numbers are small beside a global fleet of about 800 LNG carriers, but they are about one in 10 of the ships that have been carrying gas out of the Gulf, a group in which older vessels are common. Qatar can still produce gas; what is shrinking is the number of owners and crews willing to collect it. QatarEnergy has told Italy’s Edison that cargoes will be disrupted until early May 2027 under a force majeure notice.",
+      "In Europe, the immediate test comes on Jan. 1, when a ban on Russian LNG delivered under long-term contracts takes effect. A cold January, more than any political deal, is what could end the price slide. For now, traders are betting on abundant supply and mild weather, even as the list of ships willing to sail into the Gulf grows shorter."
+    ],
+    "keyFacts": [
+      "Europe’s TTF benchmark fell 11 percent to €63.84 per megawatt-hour, the sixth straight weekly decline.",
+      "At least five LNG carriers were hit in December, and Strait of Hormuz crossings fell 41 percent, according to RCSGS’s review of tracking data.",
+      "EU gas storage was 55.2 percent full on Dec. 22, about 12 percentage points below a year earlier."
+    ],
+    "sources": [
+      { "title": "Gas gets cheaper as the war at sea spreads to the anchorages", "publisher": "RCSGS LNG Weekly", "url": "https://www.rcsgs.org/lng/weekly/2026-12-26", "date": "2026-12-26" }
+    ],
+    "tags": ["Natural Gas", "LNG", "Energy", "Middle East", "Europe"]
+  }
+]

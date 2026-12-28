@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "hezbollah-commander-bilal-abu-issa-killed",
+    "section": "world",
+    "headline": "Hezbollah Says a Senior Commander Was Killed in an Israeli Strike in Lebanon",
+    "summary": "Hezbollah said an Israeli strike on Saturday killed senior military commander Bilal Abu Issa in Mount Lebanon and warned that his death would have “dangerous consequences.” Israel’s military said it had struck a senior Hezbollah commander.",
+    "publishedAt": "2026-12-28T06:38:00-05:00",
+    "body": [
+      "Hezbollah said on Saturday that an Israeli airstrike in Mount Lebanon killed one of its senior military commanders, Bilal Abu Issa, and warned that the killing would have “dangerous consequences,” Agence France-Presse reported. Israel’s military confirmed it had struck a senior Hezbollah commander. Lebanon’s official news agency said two people were killed in the attack.",
+      "The strike was the most significant test of the fragile calm between Israel and Hezbollah in months. The group did not immediately announce a response, and Israeli officials said the military was preparing for possible retaliation along the northern border."
+    ],
+    "sources": [
+      { "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’", "publisher": "Agence France-Presse", "url": "https://www.afp.com/en/hezbollah-warns-commanders-slaying-will-have-dangerous-consequences", "date": "2026-12-27" },
+      { "title": "One killed, three injured in Israeli airstrike on southern Lebanon", "publisher": "Xinhua", "url": "https://english.news.cn/20261227/d063b12c7a364ec7b682d0f3a66da3b6/c.html", "date": "2026-12-27" }
+    ],
+    "tags": ["Hezbollah", "Israel", "Lebanon"]
+  },
+  {
+    "slug": "japan-education-minister-seki-resigns",
+    "section": "politics",
+    "headline": "Japan’s Education Minister Resigns Over Fundraising Scandal",
+    "summary": "Yoshihiro Seki submitted his resignation to Prime Minister Sanae Takaichi on Monday after months of criticism over political fundraising parties at which government officials spoke to corporate guests.",
+    "publishedAt": "2026-12-28T06:22:00-05:00",
+    "body": [
+      "TOKYO — Japan’s education minister, Yoshihiro Seki, submitted his resignation to Prime Minister Sanae Takaichi on Monday, becoming the second cabinet minister to step down since Takaichi took office in October.",
+      "Seki had faced mounting criticism over political fundraising events at which ministry officials were invited to explain policy to corporate attendees, including companies linked to biopharmaceuticals. Opposition parties submitted a censure motion against him in the upper house in November; it was rejected by four votes, but fresh allegations surfaced afterward and the pressure continue.",
+      "The resignation comes days before the ordinary parliamentary session is set to open in January. “I have submitted my resignation to Prime Minister Takaichi,” Seki told reporters at the prime minister’s office."
+    ],
+    "sources": [
+      { "title": "Embattled education minister Yoshihiro Seki submits resignation", "publisher": "The Japan Times", "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns", "date": "2026-12-28" },
+      { "title": "Japan’s Education Minister Yoshihiro Seki Resigns", "publisher": "The Japan News / The Yomiuri Shimbun", "url": "https://japannews.yomiuri.co.jp/politics/politics-government/20261228-366101", "date": "2026-12-28" }
+    ],
+    "tags": ["Japan", "Sanae Takaichi", "Politics"]
+  },
+  {
+    "slug": "washington-raw-milk-recalls",
+    "section": "health",
+    "headline": "Two Washington Dairies Recall Raw Milk Nine Days Apart",
+    "summary": "True North Creamery recalled raw whole milk after state testing found Shiga toxin-producing E. coli, and Cowlitz Hill Guernseys recalled raw milk over possible contamination with Coxiella burnetii, the bacteria that causes Q fever.",
+    "publishedAt": "2026-12-28T05:42:00-05:00",
+    "body": [
+      "Two licensed raw-milk dairies in Washington State recalled milk in the final weeks of 2026, Food Safety News reported. True North Creamery of Northport recalled half-gallon and quart containers of raw whole milk on Dec. 14 after a routine state sample taken Dec. 7 tested positive for Shiga toxin-producing E. coli; the notice said there were no known illnesses.",
+      "Nine days later, Cowlitz Hill Guernseys of Salkum recalled raw milk with best-used-by dates from Dec. 18, 2026, through Jan. 4, 2027. Its notice said the milk may be contaminated with Coxiella burnetii, which can cause Q fever, and that the dairy had completed the steps required by the state to resume sales. No illnesses had been reported.",
+      "Food Safety News advised customers not to drink either product and to return it to the store for a refund, and noted that raw milk is often stored in freezers."
+    ],
+    "sources": [
+      { "title": "Two dairies recall raw milk", "publisher": "Food Safety News", "url": "https://www.foodsafetynews.com/2026/12/two-dairies-recall-raw-milk", "date": "2026-12-26" },
+      { "title": "True North Creamery LLC Voluntary Recall of Retail Raw Whole Milk", "publisher": "Washington State Department of Agriculture", "url": "https://agr.wa.gov/lookuptypes/recallfile/172", "date": "2026-12-14" },
+      { "title": "Cowlitz Hill Guernseys LLC Recalls Raw Milk Because of Possible Health Risk", "publisher": "Washington State Department of Agriculture", "url": "https://agr.wa.gov/lookuptypes/recallfile/173", "date": "2026-12-23" }
+    ],
+    "tags": ["Food Safety", "Raw Milk", "Washington", "Recalls"]
+  }
+]
