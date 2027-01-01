@@ -6,63 +6,43 @@
   },
   "source": "National Weather Service",
   "sourceUrl": "https://forecast.weather.gov/MapClick.php?lat=40.7128&lon=-74.006",
-  "updatedAt": "2026-12-31T18:23:44.173Z",
+  "updatedAt": "2027-01-01T18:43:26.429Z",
   "current": {
-    "temperature": 46,
+    "temperature": 45,
     "temperatureUnit": "F",
-    "shortForecast": "Mostly Sunny",
-    "windSpeed": "NW wind 3 to 7 mph",
-    "detail": "Mostly sunny. High near 46, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 7 mph."
+    "shortForecast": "Sunny",
+    "windSpeed": "N wind 5 mph",
+    "detail": "Sunny, with a high near 45. North wind around 5 mph."
   },
   "periods": [
     {
-      "name": "Today",
-      "temperature": 46,
+      "name": "New Year's Day",
+      "temperature": 45,
       "temperatureUnit": "F",
-      "windSpeed": "3 to 7 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny. High near 46, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 7 mph.",
+      "windSpeed": "5 mph",
+      "windDirection": "N",
+      "shortForecast": "Sunny",
+      "detailedForecast": "Sunny, with a high near 45. North wind around 5 mph.",
       "isDaytime": true
     },
     {
       "name": "Tonight",
-      "temperature": 35,
-      "temperatureUnit": "F",
-      "windSpeed": "5 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 35. Northwest wind around 5 mph.",
-      "isDaytime": false
-    },
-    {
-      "name": "New Year's Day",
-      "temperature": 46,
-      "temperatureUnit": "F",
-      "windSpeed": "3 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny, with a high near 46. Northwest wind around 3 mph.",
-      "isDaytime": true
-    },
-    {
-      "name": "Friday Night",
       "temperature": 39,
       "temperatureUnit": "F",
-      "windSpeed": "3 mph",
-      "windDirection": "W",
-      "shortForecast": "Mostly Cloudy then Chance Rain And Snow",
-      "detailedForecast": "A chance of rain and snow after 1am. Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. West wind around 3 mph. Chance of precipitation is 30%.",
+      "windSpeed": "2 to 6 mph",
+      "windDirection": "N",
+      "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
+      "detailedForecast": "A slight chance of rain after 4am. Mostly cloudy, with a low around 39. North wind 2 to 6 mph. Chance of precipitation is 20%.",
       "isDaytime": false
     },
     {
       "name": "Saturday",
-      "temperature": 44,
+      "temperature": 43,
       "temperatureUnit": "F",
-      "windSpeed": "5 to 13 mph",
+      "windSpeed": "7 to 14 mph",
       "windDirection": "N",
-      "shortForecast": "Chance Rain And Snow",
-      "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 44. North wind 5 to 13 mph. Chance of precipitation is 50%.",
+      "shortForecast": "Rain And Snow Likely",
+      "detailedForecast": "A slight chance of rain before 7am, then rain and snow likely between 7am and 4pm. Mostly cloudy. High near 43, with temperatures falling to around 41 in the afternoon. North wind 7 to 14 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
       "isDaytime": true
     },
     {
@@ -71,18 +51,38 @@
       "temperatureUnit": "F",
       "windSpeed": "16 mph",
       "windDirection": "N",
-      "shortForecast": "Slight Chance Light Snow then Partly Cloudy",
-      "detailedForecast": "A slight chance of snow before 7pm. Partly cloudy. Low around 34, with temperatures rising to around 36 overnight.",
+      "shortForecast": "Mostly Clear",
+      "detailedForecast": "Mostly clear. Low around 34, with temperatures rising to around 36 overnight. North wind around 16 mph.",
       "isDaytime": false
     },
     {
       "name": "Sunday",
       "temperature": 43,
       "temperatureUnit": "F",
-      "windSpeed": "12 to 15 mph",
+      "windSpeed": "14 mph",
       "windDirection": "N",
       "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 43.",
+      "detailedForecast": "Sunny, with a high near 43. North wind around 14 mph.",
+      "isDaytime": true
+    },
+    {
+      "name": "Sunday Night",
+      "temperature": 35,
+      "temperatureUnit": "F",
+      "windSpeed": "13 mph",
+      "windDirection": "N",
+      "shortForecast": "Clear",
+      "detailedForecast": "Clear. Low around 35, with temperatures rising to around 37 overnight.",
+      "isDaytime": false
+    },
+    {
+      "name": "Monday",
+      "temperature": 44,
+      "temperatureUnit": "F",
+      "windSpeed": "5 to 12 mph",
+      "windDirection": "N",
+      "shortForecast": "Sunny",
+      "detailedForecast": "Sunny, with a high near 44.",
       "isDaytime": true
     }
   ],
